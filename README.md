@@ -330,3 +330,12 @@ modify, and ship, including commercially. See [LICENSE](./LICENSE).
 
 If this template helped you, a ⭐ on the repo is appreciated. Remove the `LICENSE`/attribution
 only if your fork's license allows it — MIT requires keeping the copyright notice.
+
+---
+
+## ☕ Support Developer
+
+If you find this project helpful, consider supporting the developer:
+
+- **Saweria:** https://saweria.co/fiqtor
+- **Buy Me a Coffee:** https://buymeacoffee.com/fiqtor
